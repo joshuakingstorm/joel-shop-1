@@ -1,0 +1,83 @@
+{
+  "name": "Quick e-Mart UG",
+  "short_name": "Quick e-Mart",
+  "description": "Your one-stop online shopping destination for electronics, fashion, home appliances and more",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f68b1e",
+  "theme_color": "#f68b1e",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "splash_pages": null,
+  "prefer_related_applications": false,
+  "categories": ["shopping", "ecommerce", "lifestyle"],
+  "lang": "en",
+  "dir": "ltr",
+  "display_override": ["window-controls-overlay", "standalone", "fullscreen"],
+  "shortcuts": [
+    {
+      "name": "View Cart",
+      "short_name": "Cart",
+      "description": "View your shopping cart",
+      "url": "/?page=cart",
+      "icons": [{ "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142", "sizes": "192x192" }]
+    },
+    {
+      "name": "Categories",
+      "short_name": "Shop",
+      "description": "Browse products by category",
+      "url": "/?page=categories",
+      "icons": [{ "src": "https://ik.imagekit.io/kingstormtech/app%20icon.png?updatedAt=1770905395142", "sizes": "192x192" }]
+    }
+  ]
+}
